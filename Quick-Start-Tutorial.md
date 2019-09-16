@@ -1,4 +1,3 @@
-# Quick Start Tutorial
 
 This guide will take you through the basic steps involved in getting **GILES** up and running in your project.
 
