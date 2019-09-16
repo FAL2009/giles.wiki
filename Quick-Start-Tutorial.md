@@ -44,7 +44,7 @@ Now that the Level Editor is accessible and running, you'll need some building b
 1. Inside that folder, add a new folder named **Level Editor Prefabs**.
 1. Drag a prefab into the **Resources/Level Editor Prefabs** folder.  **GILES** will automatically recognize this as a new resource and tag it with a `pb_MetaDataComponent`.
 
-![Resources / Level Editor Prefabs](resources_leveleditorprefabs.png)
+![Level Editor Prefabs](https://github.com/FAL2009/giles/blob/master/docs/docs/tutorial/resources_leveleditorprefabs.PNG)
 
 If there is not a `pb_MetaDataComponent` on the prefab, make sure that the folder names are correct (capitalization matters) and that the object is a prefab (Assets are not allowed).
 
