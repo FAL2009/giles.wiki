@@ -3,5 +3,4 @@ API:
 * Inspector: <https://github.com/FAL2009/giles/wiki/Inspector>
 
 Tutorials:
-> Here is actualy nothing
-
+<https://github.com/FAL2009/giles/wiki/Tutorials>
