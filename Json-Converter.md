@@ -6,7 +6,8 @@ Use to convert a class (f.e.: Color, Matrix, ...) in a Json string.
 > Type: JsonConverter \
 Namespace: GILES.Serialization
 # virtual:
-> void WriteJson \
+> void WriteJson 
+
 Example: 
 
                     JObject o = new JObject();
@@ -22,13 +23,15 @@ Example:
 			}
 
 			o.WriteTo(writer, serializer.Converters.ToArray());`
-> object ReadJson \
+> object ReadJson 
+
 Example: 
 
                    //Covert to a float
                    JObject o = JObject.Load(reader);
                    return (float) o.GetValue("value");
 > bool CanConvert
+
 Example:
 
                   //Not needed in every class
