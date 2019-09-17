@@ -1,3 +1,7 @@
+# usage
+
+Use to convert a class (f.e.: Color, Matrix, ...) in a Json string.
+
 # class:
 > Type: JsonConverter \
 Namespace: GILES.Serialization
