@@ -1,7 +1,7 @@
-### class:
+# class:
 > Type: JsonConverter \
 Namespace: GILES.Serialization
-### virtual:
+# virtual:
 > void WriteJson \
 Example: 
 
