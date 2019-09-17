@@ -1,3 +1,3 @@
 # class
-> name: pb_TypeInspector\
-namespace: GILES.Interface
+> Name: pb_TypeInspector\
+Namespace: GILES.Interface
