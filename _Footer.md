@@ -1,1 +1,1 @@
-> Original version by Unity Copyright © 2019 Unity Technologies
+> Original version by Unity Copyright © 2020 Unity Technologies
